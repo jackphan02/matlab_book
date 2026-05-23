@@ -1,0 +1,75 @@
+  GeneratingGraphicsNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly GeneratingGraphicsNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class GeneratingGraphicsNameSpace.GeneratingGraphics: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    multiPlotForArrays(): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForArrays(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    multiPlotForFuncs(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(): PrivateScope, Public, HideBySig
+    mytextread(MWArray): PrivateScope, Public, HideBySig
+    mytextread(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    simplePlot(): PrivateScope, Public, HideBySig
+    simplePlot(MWArray): PrivateScope, Public, HideBySig
+    simplePlot(MWArray, MWArray): PrivateScope, Public, HideBySig
+    simplePlot(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    simplePlot(Int32): PrivateScope, Public, HideBySig
+    simplePlot(Int32, MWArray): PrivateScope, Public, HideBySig
+    simplePlot(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    simplePlot(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

@@ -1,0 +1,36 @@
+  IntegrationNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly IntegrationNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class IntegrationNameSpace.Integration: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    mydblquad(): PrivateScope, Public, HideBySig
+    mydblquad(MWArray): PrivateScope, Public, HideBySig
+    mydblquad(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydblquad(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myquad(): PrivateScope, Public, HideBySig
+    myquad(MWArray): PrivateScope, Public, HideBySig
+    myquad(MWArray, MWArray): PrivateScope, Public, HideBySig
+    myquad(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myquad(Int32): PrivateScope, Public, HideBySig
+    myquad(Int32, MWArray): PrivateScope, Public, HideBySig
+    myquad(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myquad(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myquad(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

@@ -1,0 +1,50 @@
+  MatrixComputationsNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly MatrixComputationsNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class MatrixComputationsNameSpace.MatrixComputations: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    mydet(): PrivateScope, Public, HideBySig
+    mydet(MWArray): PrivateScope, Public, HideBySig
+    mydet(Int32): PrivateScope, Public, HideBySig
+    mydet(Int32, MWArray): PrivateScope, Public, HideBySig
+    mydet(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myinv(): PrivateScope, Public, HideBySig
+    myinv(MWArray): PrivateScope, Public, HideBySig
+    myinv(Int32): PrivateScope, Public, HideBySig
+    myinv(Int32, MWArray): PrivateScope, Public, HideBySig
+    myinv(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myminus(): PrivateScope, Public, HideBySig
+    myminus(MWArray): PrivateScope, Public, HideBySig
+    myminus(MWArray, MWArray): PrivateScope, Public, HideBySig
+    myminus(Int32): PrivateScope, Public, HideBySig
+    myminus(Int32, MWArray): PrivateScope, Public, HideBySig
+    myminus(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myminus(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mymtimes(): PrivateScope, Public, HideBySig
+    mymtimes(MWArray): PrivateScope, Public, HideBySig
+    mymtimes(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymtimes(Int32): PrivateScope, Public, HideBySig
+    mymtimes(Int32, MWArray): PrivateScope, Public, HideBySig
+    mymtimes(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymtimes(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myplus(): PrivateScope, Public, HideBySig
+    myplus(MWArray): PrivateScope, Public, HideBySig
+    myplus(MWArray, MWArray): PrivateScope, Public, HideBySig
+    myplus(Int32): PrivateScope, Public, HideBySig
+    myplus(Int32, MWArray): PrivateScope, Public, HideBySig
+    myplus(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myplus(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mytranspose(): PrivateScope, Public, HideBySig
+    mytranspose(MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

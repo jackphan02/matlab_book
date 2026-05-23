@@ -1,0 +1,79 @@
+  LinearSystemNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly LinearSystemNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class LinearSystemNameSpace.LinearSystem: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    mydiag(): PrivateScope, Public, HideBySig
+    mydiag(MWArray): PrivateScope, Public, HideBySig
+    mydiag(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydiag(Int32): PrivateScope, Public, HideBySig
+    mydiag(Int32, MWArray): PrivateScope, Public, HideBySig
+    mydiag(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mydiag(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myextractmatrix(): PrivateScope, Public, HideBySig
+    myextractmatrix(MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myextractmatrix(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myfull(): PrivateScope, Public, HideBySig
+    myfull(MWArray): PrivateScope, Public, HideBySig
+    myfull(Int32): PrivateScope, Public, HideBySig
+    myfull(Int32, MWArray): PrivateScope, Public, HideBySig
+    myfull(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mylu(): PrivateScope, Public, HideBySig
+    mylu(MWArray): PrivateScope, Public, HideBySig
+    mylu(Int32): PrivateScope, Public, HideBySig
+    mylu(Int32, MWArray): PrivateScope, Public, HideBySig
+    mylu(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mymldivide(): PrivateScope, Public, HideBySig
+    mymldivide(MWArray): PrivateScope, Public, HideBySig
+    mymldivide(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymldivide(Int32): PrivateScope, Public, HideBySig
+    mymldivide(Int32, MWArray): PrivateScope, Public, HideBySig
+    mymldivide(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymldivide(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mymrdivide(): PrivateScope, Public, HideBySig
+    mymrdivide(MWArray): PrivateScope, Public, HideBySig
+    mymrdivide(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymrdivide(Int32): PrivateScope, Public, HideBySig
+    mymrdivide(Int32, MWArray): PrivateScope, Public, HideBySig
+    mymrdivide(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mymrdivide(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mysparse(): PrivateScope, Public, HideBySig
+    mysparse(MWArray): PrivateScope, Public, HideBySig
+    mysparse(Int32): PrivateScope, Public, HideBySig
+    mysparse(Int32, MWArray): PrivateScope, Public, HideBySig
+    mysparse(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myspdiags(): PrivateScope, Public, HideBySig
+    myspdiags(MWArray): PrivateScope, Public, HideBySig
+    myspdiags(MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(Int32): PrivateScope, Public, HideBySig
+    myspdiags(Int32, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    myspdiags(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mytranspose(): PrivateScope, Public, HideBySig
+    mytranspose(MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

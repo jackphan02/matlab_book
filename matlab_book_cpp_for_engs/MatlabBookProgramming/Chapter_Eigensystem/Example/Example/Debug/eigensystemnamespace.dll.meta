@@ -1,0 +1,19 @@
+  EigensystemNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly EigensystemNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class EigensystemNameSpace.Eigensystem: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    myeig(): PrivateScope, Public, HideBySig
+    myeig(MWArray): PrivateScope, Public, HideBySig
+    myeig(Int32): PrivateScope, Public, HideBySig
+    myeig(Int32, MWArray): PrivateScope, Public, HideBySig
+    myeig(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

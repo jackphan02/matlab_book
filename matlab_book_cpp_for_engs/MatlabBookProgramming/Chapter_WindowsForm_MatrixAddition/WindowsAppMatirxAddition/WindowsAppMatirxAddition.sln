@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WindowsAppMatirxAddition", "WindowsAppMatirxAddition\WindowsAppMatirxAddition.vcproj", "{FE139019-1250-403F-94B7-3D25C8469237}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE139019-1250-403F-94B7-3D25C8469237}.Debug|Win32.ActiveCfg = Debug|Win32
+		{FE139019-1250-403F-94B7-3D25C8469237}.Debug|Win32.Build.0 = Debug|Win32
+		{FE139019-1250-403F-94B7-3D25C8469237}.Release|Win32.ActiveCfg = Release|Win32
+		{FE139019-1250-403F-94B7-3D25C8469237}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

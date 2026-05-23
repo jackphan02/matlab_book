@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Example", "Example\Example.vcproj", "{9CA7CBFB-6CFF-4869-B621-AE190E218A3C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CA7CBFB-6CFF-4869-B621-AE190E218A3C}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9CA7CBFB-6CFF-4869-B621-AE190E218A3C}.Debug|Win32.Build.0 = Debug|Win32
+		{9CA7CBFB-6CFF-4869-B621-AE190E218A3C}.Release|Win32.ActiveCfg = Release|Win32
+		{9CA7CBFB-6CFF-4869-B621-AE190E218A3C}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

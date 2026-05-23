@@ -1,0 +1,497 @@
+  MathWorks.MATLAB.NET.Arrays.MWResources.resources - Embedded, ContainedInManifestFile, 
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=SHA1, flags=None
+Assembly System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Class MathWorks.MATLAB.NET.Arrays.MWArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable
+  Interfaces:
+    System.ICloneable
+    System.Runtime.Serialization.ISerializable
+    System.IDisposable
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWArray Item [Int32[]] 'get set' : 
+    Boolean NativeGCEnabled 'get set' : 
+    Int64 NativeGCBlockSize 'get ' : 
+    MathWorks.MATLAB.NET.Arrays.MWArrayType ArrayType 'get ' : 
+    Int32[] Dimensions 'get ' : 
+    Boolean IsDisposed 'get ' : 
+    Boolean IsEmpty 'get ' : 
+    Boolean IsCellArray 'get ' : 
+    Boolean IsCharArray 'get ' : 
+    Boolean IsLogicalArray 'get ' : 
+    Boolean IsNumericArray 'get ' : 
+    Boolean IsStructArray 'get ' : 
+    Int32 NumberofDimensions 'get ' : 
+    Int32 NumberOfElements 'get ' : 
+  Methods:
+    DisposeArray(Object): PrivateScope, Public, Static, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], MWArray): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Double): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    GetObjectData(SerializationInfo, StreamingContext): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    get_NativeGCEnabled(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_NativeGCEnabled(Boolean): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_NativeGCBlockSize(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_ArrayType(): PrivateScope, Public, HideBySig, SpecialName
+    get_Dimensions(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    get_IsDisposed(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    get_IsEmpty(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, SpecialName
+    get_IsCellArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsCharArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsLogicalArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNumericArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsStructArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberofDimensions(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberOfElements(): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+    ToArray(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+Class MathWorks.MATLAB.NET.Arrays.MWIndexArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.MWArray
+  Properties:
+    Boolean IsSparse 'get ' : 
+    Int32 NonZeroMaxStorage 'get ' : 
+  Methods:
+    op_Implicit(Int32): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Byte[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int16[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int32[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int64[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IsSparse(): PrivateScope, Public, HideBySig, SpecialName
+    get_NonZeroMaxStorage(): PrivateScope, Public, HideBySig, SpecialName
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+Class MathWorks.MATLAB.NET.Arrays.MWLogicalArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.MWIndexArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Boolean[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Boolean[], Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWLogicalArray Item [Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWLogicalArray Empty 'get ' : 
+    Boolean IsScalar 'get ' : 
+  Methods:
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], MWLogicalArray): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(MWLogicalArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Boolean): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IsScalar(): PrivateScope, Public, HideBySig, SpecialName
+    MakeSparse(Int32, Int32, Int32): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32[], Int32[], Boolean[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Boolean[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Boolean[], Int32): PrivateScope, Public, Static, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToVector(): PrivateScope, Public, HideBySig
+    ToArray(): PrivateScope, Public, Virtual, HideBySig
+Class MathWorks.MATLAB.NET.Utility.MWMCR: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(System.String, System.String, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String, System.String, System.IO.Stream, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Fields:
+    Boolean MCRAppInitialized : Public, Static
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    InitializeApplication(String[]): PrivateScope, Public, Static, HideBySig
+    TerminateApplication(): PrivateScope, Public, Static, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig
+    EvaluateFunction(String, Object[]): PrivateScope, Public, HideBySig
+    EvaluateFunction(String, MWArray[]): PrivateScope, Public, HideBySig
+    EvaluateFunction(String, Int32, MWArray[]): PrivateScope, Public, HideBySig
+    EvaluateFunction(Int32, String, MWArray[]): PrivateScope, Public, HideBySig
+    EvaluateFunction(Int32, String, Object[]): PrivateScope, Public, HideBySig
+    EvaluateFunction(String, Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    GetMCRLogFileName(): PrivateScope, Public, Static, HideBySig
+    IsMCRInitialized(): PrivateScope, Public, Static, HideBySig
+    IsMCRJVMEnabled(): PrivateScope, Public, Static, HideBySig
+Class MathWorks.MATLAB.NET.Utility.NativeGCAttribute: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Attribute
+    Void .ctor(Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Boolean, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean GCEnabled 'get ' : 
+    Int32 GCBlockSize 'get set' : 
+  Methods:
+    get_GCEnabled(): PrivateScope, Public, HideBySig, SpecialName
+    get_GCBlockSize(): PrivateScope, Public, HideBySig, SpecialName
+    set_GCBlockSize(Int32): PrivateScope, Public, HideBySig, SpecialName
+Class MathWorks.MATLAB.NET.Arrays.MWCellArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.MWArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWNumericArray): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWCharArray): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWArray Item [Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWCellArray Empty 'get ' : 
+  Methods:
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], MWArray): PrivateScope, Public, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToArray(): PrivateScope, Public, Virtual, HideBySig
+Struct MathWorks.MATLAB.NET.Arrays.native.MWArrayType: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Array = 0 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Index = 1 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Numeric = 2 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Logical = 3 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Character = 4 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Cell = 5 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType Structure = 6 : Public, Static, Literal, HasDefault
+Class MathWorks.MATLAB.NET.Arrays.native.MWArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable
+  Interfaces:
+    System.ICloneable
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.native.MWArrayType ArrayType 'get ' : 
+    Int32[] Dimensions 'get ' : 
+    Boolean IsCellArray 'get ' : 
+    Boolean IsCharArray 'get ' : 
+    Boolean IsLogicalArray 'get ' : 
+    Boolean IsNumericArray 'get ' : 
+    Boolean IsStructArray 'get ' : 
+    Boolean IsEmpty 'get ' : 
+    Int32 NumberofDimensions 'get ' : 
+    Int32 NumberOfElements 'get set' : 
+  Methods:
+    get_ArrayType(): PrivateScope, Public, HideBySig, SpecialName
+    get_Dimensions(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsCellArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsCharArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsLogicalArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNumericArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsStructArray(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsEmpty(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberofDimensions(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberOfElements(): PrivateScope, Public, HideBySig, SpecialName
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask
+Class MathWorks.MATLAB.NET.Utility.MWCTFStreamReader: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(System.IO.Stream): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    IntPtr CtfStreamReadFcn 'get ' : 
+  Methods:
+    get_CtfStreamReadFcn(): PrivateScope, Public, HideBySig, SpecialName
+Struct MathWorks.MATLAB.NET.Arrays.MWArrayComponent: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MathWorks.MATLAB.NET.Arrays.MWArrayComponent Real = 0 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayComponent Imaginary = 1 : Public, Static, Literal, HasDefault
+Struct MathWorks.MATLAB.NET.Arrays.MWArrayComplexity: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MathWorks.MATLAB.NET.Arrays.MWArrayComplexity Real = 0 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayComplexity Complex = 1 : Public, Static, Literal, HasDefault
+Struct MathWorks.MATLAB.NET.Arrays.MWNumericType: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Double = 6 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Single = 7 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Int8 = 8 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType UInt8 = 9 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Int16 = 10 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType UInt16 = 11 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Int32 = 12 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType UInt32 = 13 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType Int64 = 14 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWNumericType UInt64 = 15 : Public, Static, Literal, HasDefault
+Class MathWorks.MATLAB.NET.Arrays.MWNumericArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable
+  :MathWorks.MATLAB.NET.Arrays.MWIndexArray
+    Void .ctor(Int16, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int16, Int16): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int16, Int16, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int64): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int64, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int64, Int64): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int64, Int64, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Single, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Single, Single): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Single, Single, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Double, Double): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWArrayComplexity, Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWArrayComplexity, MathWorks.MATLAB.NET.Arrays.MWNumericType, Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Byte[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Byte[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Byte[], Byte[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Byte[], Byte[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int16[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int16[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int16[], Int16[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int16[], Int16[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int32[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int32[], Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int32[], Int32[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int64[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int64[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int64[], Int64[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Int64[], Int64[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Single[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Single[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Single[], Single[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Single[], Single[], Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Double[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Double[], Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Double[], Double[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, Double[], Double[], Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array, Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array, System.Array): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array, System.Array, Boolean, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWNumericType): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Byte): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Byte, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Byte, Byte): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Byte, Byte, Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int16): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    MathWorks.MATLAB.NET.Arrays.MWNumericArray Inf : Public, Static, InitOnly
+    MathWorks.MATLAB.NET.Arrays.MWNumericArray NaN : Public, Static, InitOnly
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWNumericArray Item [Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWNumericArray Item [MathWorks.MATLAB.NET.Arrays.MWArrayComponent, Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWNumericArray Empty 'get ' : 
+    Double FloatingPointAccuracy 'get ' : 
+    MathWorks.MATLAB.NET.Arrays.MWNumericType NumericType 'get ' : 
+    Boolean IsByte 'get ' : 
+    Boolean IsComplex 'get ' : 
+    Boolean IsDouble 'get ' : 
+    Boolean IsFloat 'get ' : 
+    Boolean IsInteger 'get ' : 
+    Boolean IsLong 'get ' : 
+    Boolean IsInfinity 'get ' : 
+    Boolean IsNaN 'get ' : 
+    Boolean IsShort 'get ' : 
+  Methods:
+    get_NumericType(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsByte(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsComplex(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsDouble(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsFloat(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsInteger(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsLong(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsInfinity(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsNaN(): PrivateScope, Public, HideBySig, SpecialName
+    get_IsShort(): PrivateScope, Public, HideBySig, SpecialName
+    MakeSparse(Int32, Int32, MWArrayComplexity, Int32): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32[], Int32[], Double[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32[], Int32[], Double[], Double[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Double[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Double[], Int32): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Double[], Double[]): PrivateScope, Public, Static, HideBySig
+    MakeSparse(Int32, Int32, Int32[], Int32[], Double[], Double[], Int32): PrivateScope, Public, Static, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    ToVector(MWArrayComponent): PrivateScope, Public, HideBySig
+    ToArray(): PrivateScope, Public, Virtual, HideBySig
+    ToArray(MWArrayComponent): PrivateScope, Public, HideBySig
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], MWNumericArray): PrivateScope, Public, HideBySig, SpecialName
+    get_Item(MWArrayComponent, Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(MWArrayComponent, Int32[], MWNumericArray): PrivateScope, Public, HideBySig, SpecialName
+    op_Implicit(Byte): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int16): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int32): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int64): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Single): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Double): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Byte[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int16[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int32[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Int64[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Single[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Double[]): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(Array): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Explicit(MWNumericArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    ToScalarByte(): PrivateScope, Public, HideBySig
+    ToScalarShort(): PrivateScope, Public, HideBySig
+    ToScalarInteger(): PrivateScope, Public, HideBySig
+    ToScalarLong(): PrivateScope, Public, HideBySig
+    ToScalarFloat(): PrivateScope, Public, HideBySig
+    ToScalarDouble(): PrivateScope, Public, HideBySig
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_FloatingPointAccuracy(): PrivateScope, Public, Static, HideBySig, SpecialName
+Struct MathWorks.MATLAB.NET.Arrays.MWArrayType: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Array = 0 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Index = 1 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Numeric = 2 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Logical = 3 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Character = 4 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Cell = 5 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType NativeObjArray = 6 : Public, Static, Literal, HasDefault
+    MathWorks.MATLAB.NET.Arrays.MWArrayType Structure = 7 : Public, Static, Literal, HasDefault
+Class MathWorks.MATLAB.NET.Arrays.MWStructArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.MWArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[], System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(MathWorks.MATLAB.NET.Arrays.MWArray[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWArray Item [System.String, Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWArray Item [System.String] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWStructArray Empty 'get ' : 
+    System.String[] FieldNames 'get ' : 
+    Int32 NumberOfFields 'get ' : 
+  Methods:
+    get_Item(String, Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(String, Int32[], MWArray): PrivateScope, Public, HideBySig, SpecialName
+    get_Item(String): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(String, MWArray): PrivateScope, Public, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_FieldNames(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberOfFields(): PrivateScope, Public, HideBySig, SpecialName
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    GetField(String, Int32): PrivateScope, Public, HideBySig
+    GetField(String): PrivateScope, Public, HideBySig
+    IsField(String): PrivateScope, Public, HideBySig
+    RemoveField(String): PrivateScope, Public, HideBySig
+    SetField(String, MWArray): PrivateScope, Public, HideBySig
+    ToArray(): PrivateScope, Public, Virtual, HideBySig
+Class MathWorks.MATLAB.NET.Arrays.native.MWStructArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.native.MWArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32, System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[], System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Object[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.Object Item [System.String, Int32[]] 'get set' : 
+    System.Object Item [System.String] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.native.MWStructArray Empty 'get ' : 
+    System.String[] FieldNames 'get ' : 
+    Int32 NumberOfFields 'get ' : 
+  Methods:
+    get_Item(String, Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(String, Int32[], Object): PrivateScope, Public, HideBySig, SpecialName
+    get_Item(String): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(String, Object): PrivateScope, Public, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_FieldNames(): PrivateScope, Public, HideBySig, SpecialName
+    get_NumberOfFields(): PrivateScope, Public, HideBySig, SpecialName
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    GetField(String, Int32): PrivateScope, Public, HideBySig
+    GetField(String): PrivateScope, Public, HideBySig
+    SetField(String, Object): PrivateScope, Public, HideBySig
+    IsField(String): PrivateScope, Public, HideBySig
+    RemoveField(String): PrivateScope, Public, HideBySig
+Class MathWorks.MATLAB.NET.Utility.Images: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    renderArrayData(MWArray): PrivateScope, Public, Static, HideBySig
+Class MathWorks.MATLAB.NET.Arrays.MWCharArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.MWArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Char): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Char[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.Array): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    MathWorks.MATLAB.NET.Arrays.MWCharArray Item [Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.MWCharArray Empty 'get ' : 
+  Methods:
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], MWCharArray): PrivateScope, Public, HideBySig, SpecialName
+    op_Explicit(MWCharArray): PrivateScope, Public, Static, HideBySig, SpecialName
+    op_Implicit(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    ToArray(): PrivateScope, Public, Virtual, HideBySig
+    ToString(): PrivateScope, Public, Virtual, HideBySig
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    GetHashCode(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+Class MathWorks.MATLAB.NET.Arrays.native.MWCellArray: AutoLayout, AnsiClass, Class, Public, SequentialLayout, Serializable, BeforeFieldInit
+  :MathWorks.MATLAB.NET.Arrays.native.MWArray
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32, Int32): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(Int32[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.Object Item [Int32[]] 'get set' : 
+    MathWorks.MATLAB.NET.Arrays.native.MWCellArray Empty 'get ' : 
+  Methods:
+    get_Item(Int32[]): PrivateScope, Public, HideBySig, SpecialName
+    set_Item(Int32[], Object): PrivateScope, Public, HideBySig, SpecialName
+    get_Empty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    Clone(): PrivateScope, Public, Virtual, HideBySig
+    Equals(Object): PrivateScope, Public, Virtual, HideBySig
+Class MathWorks.MATLAB.NET.Utility.NOJVMAttribute: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Attribute
+    Void .ctor(Boolean): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean JVMDisabled 'get ' : 
+  Methods:
+    get_JVMDisabled(): PrivateScope, Public, HideBySig, SpecialName
+Class MathWorks.MATLAB.NET.Utility.LOGFILEAttribute: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Attribute
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String LogfileName 'get ' : 
+  Methods:
+    get_LogfileName(): PrivateScope, Public, HideBySig, SpecialName
+Class MathWorks.MATLAB.NET.Utility.MWMCROptionAttribute: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Attribute
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String MWMCROption 'get ' : 
+  Methods:
+    get_MWMCROption(): PrivateScope, Public, HideBySig, SpecialName
+Class MathWorks.MATLAB.NET.Utility.MWException: AutoLayout, AnsiClass, Class, Public, Serializable, BeforeFieldInit
+  :System.ApplicationException
+    Void .ctor(System.String, System.String[]): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String StackTrace 'get ' : 
+  Methods:
+    get_StackTrace(): PrivateScope, Public, Virtual, HideBySig, SpecialName

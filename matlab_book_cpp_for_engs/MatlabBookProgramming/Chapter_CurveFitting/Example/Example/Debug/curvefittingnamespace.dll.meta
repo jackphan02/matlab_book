@@ -1,0 +1,69 @@
+  CurveFittingNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly CurveFittingNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class CurveFittingNameSpace.CurveFitting: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    CurveFittings(): PrivateScope, Public, HideBySig
+    CurveFittings(MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(Int32): PrivateScope, Public, HideBySig
+    CurveFittings(Int32, MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittings(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(Int32): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(Int32, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlots(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    CurveFittingWithPlotsAdvance(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mytextread(): PrivateScope, Public, HideBySig
+    mytextread(MWArray): PrivateScope, Public, HideBySig
+    mytextread(MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray, MWArray, MWArray): PrivateScope, Public, HideBySig
+    mytextread(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    mytranspose(): PrivateScope, Public, HideBySig
+    mytranspose(MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray): PrivateScope, Public, HideBySig
+    mytranspose(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig

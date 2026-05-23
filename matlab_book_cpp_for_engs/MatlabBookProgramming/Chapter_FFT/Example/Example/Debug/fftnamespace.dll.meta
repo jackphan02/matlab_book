@@ -1,0 +1,34 @@
+  FFTNameSpace.ctf - Embedded, ContainedInManifestFile, 
+Assembly FFTNameSpace, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=SHA1, flags=None
+Assembly MWArray, Version=2.10.1.0, Culture=neutral, PublicKeyToken=e1d84a0da19db86f: 
+	hash=SHA1, flags=None
+Class FFTNameSpace.FFT: AutoLayout, AnsiClass, Class, Public
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    myfft(): PrivateScope, Public, HideBySig
+    myfft(MWArray): PrivateScope, Public, HideBySig
+    myfft(Int32): PrivateScope, Public, HideBySig
+    myfft(Int32, MWArray): PrivateScope, Public, HideBySig
+    myfft(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myfft2(): PrivateScope, Public, HideBySig
+    myfft2(MWArray): PrivateScope, Public, HideBySig
+    myfft2(Int32): PrivateScope, Public, HideBySig
+    myfft2(Int32, MWArray): PrivateScope, Public, HideBySig
+    myfft2(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myifft(): PrivateScope, Public, HideBySig
+    myifft(MWArray): PrivateScope, Public, HideBySig
+    myifft(Int32): PrivateScope, Public, HideBySig
+    myifft(Int32, MWArray): PrivateScope, Public, HideBySig
+    myifft(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    myifft2(): PrivateScope, Public, HideBySig
+    myifft2(MWArray): PrivateScope, Public, HideBySig
+    myifft2(Int32): PrivateScope, Public, HideBySig
+    myifft2(Int32, MWArray): PrivateScope, Public, HideBySig
+    myifft2(Int32, MWArray[]&, MWArray[]): PrivateScope, Public, HideBySig
+    WaitForFiguresToDie(): PrivateScope, Public, HideBySig
